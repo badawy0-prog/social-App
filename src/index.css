@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin './hero.js';
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+
+.active {
+  @apply font-semibold !border-b-blue-400 border-b-2;
+}
+
+h1 {
+  @apply text-2xl font-semibold;
+}
